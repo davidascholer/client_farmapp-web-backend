@@ -1,0 +1,12 @@
+{
+  "name": "farmup-monorepo",
+  "private": true,
+  "version": "0.0.0",
+  "scripts": {
+    "heroku-postbuild": "./heroku-postbuild.sh"
+  },
+  "engines": {
+    "node": "20.x",
+    "npm": "10.x"
+  }
+}

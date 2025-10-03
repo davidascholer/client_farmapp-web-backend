@@ -1,0 +1,2 @@
+release: DJANGO_SETTINGS_MODULE=config.settings.prod python backend/manage.py migrate && DJANGO_SETTINGS_MODULE=config.settings.prod python backend/manage.py collectstatic --noinput
+web: bash -lc 'export DJANGO_SETTINGS_MODULE=config.settings.prod; cd backend; gunicorn config.wsgi'
